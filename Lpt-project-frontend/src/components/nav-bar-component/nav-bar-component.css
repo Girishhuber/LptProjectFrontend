@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* NAVBAR */
+.nav-container {
+  width: 100%;
+  min-height: 80px;
+  display: flex;
+  flex-wrap: wrap;
+  flex: 1;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  box-shadow: 0 0 5px rgba(136, 33, 233, 0.4);
+}
+
+.title .heading {
+  font-size: 28px;
+  color: #5a4bff;
+}
+
+.title .sub-head {
+  font-size: 16px;
+  font-style: italic;
+}
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.buttons button {
+  padding: 10px 18px;
+  font-size: 16px;
+  background: linear-gradient(to right, #6a5cff, #8f3dff);
+  border-radius: 10px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}

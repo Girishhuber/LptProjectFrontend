@@ -1,0 +1,78 @@
+.card {
+  width: 400px;
+  padding: 40px;
+  border-bottom-left-radius:20px ;
+  border-bottom-right-radius:20px ;
+  background: #fff;
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.1),
+    0 5px 20px rgba(83, 8, 145, 0.207),
+    0 5px 10px rgba(141, 2, 255, 0.207);
+}
+
+.card h2 {
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: gray;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.forgot {
+  text-align: right;
+  color: #6a5cff;
+  font-size: 14px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.login-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: linear-gradient(to right, #6a5cff, #884ed9);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-btn:disabled{
+  background-color: #aaa;
+  
+}
+.divider {
+  text-align: center;
+  margin: 20px 0;
+  color: #aaa;
+}
+
+.social {
+  display: flex;
+  gap: 10px;
+}
+
+.social button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+}
+

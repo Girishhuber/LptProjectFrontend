@@ -1,0 +1,33 @@
+<div class="container">
+  <!-- LEFT SIDE -->
+  <div class="left">
+    <div class="brand">
+      <h1>🎓 LearnTrack</h1>
+      <p>Your Learning Progress Tracker</p>
+    </div>
+
+    <div class="feature">
+      <h3>📘 Track Your Courses</h3>
+      <p>Monitor your learning journey across multiple subjects.</p>
+    </div>
+
+    <div class="feature">
+      <h3>📊 Visualize Progress</h3>
+      <p>See your improvement with beautiful charts.</p>
+    </div>
+
+    <div class="feature">
+      <h3>🏆 Earn Achievements</h3>
+      <p>Unlock badges and milestones.</p>
+    </div>
+  </div>
+
+  <div class="right">
+    <div class="tabs">
+      <button routerLink="login" [class.active]="currentAuth === 'login'" (click)="onSignInClick()">Sign In</button>
+
+      <button routerLink="register" [class.active]="currentAuth === 'register'" (click)="onSignUpClick()">Sign Up</button>
+    </div>
+    <router-outlet></router-outlet>
+  </div>
+</div>

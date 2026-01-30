@@ -1,0 +1,22 @@
+<!--loginpage -->
+
+<div class="card">
+  <h2>Welcome Back!</h2>
+  <p class="subtitle">Continue your learning journey</p>
+
+  <form>
+    <label>Email Address</label>
+    <input [(ngModel)]="loginData.email" type="email" placeholder="you@example.com" [ngModelOptions]="{standalone: true}"/>
+
+    <label>Password</label>
+    <input [(ngModel)]="loginData.passwordhashed" type="password" placeholder="••••••••" [ngModelOptions]="{standalone: true}" />
+
+    <div class="forgot">Forgot password?</div>
+
+    <button (click)="login()" class="login-btn">Sign In</button>
+
+  
+
+  
+  </form>
+</div>

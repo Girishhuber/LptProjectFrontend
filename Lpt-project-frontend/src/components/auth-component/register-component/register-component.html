@@ -1,0 +1,17 @@
+<div class="card">
+  <h2>Create A Account!</h2>
+  <p class="subtitle">Start your learning journey</p>
+
+  <form method="post">
+
+    <label>Email Address</label>
+    <input [(ngModel)]="registerdata.email" type="email" placeholder="you@example.com"  [ngModelOptions]="{standalone: true}" />
+
+    <label>Password</label>
+    <input [(ngModel)]="registerdata.passwordhashed" type="password" placeholder="••••••••"  [ngModelOptions]="{standalone: true}" />
+
+    <button class="login-btn"   (click)="register()">Sign Up</button>
+
+    
+  </form>
+</div>
